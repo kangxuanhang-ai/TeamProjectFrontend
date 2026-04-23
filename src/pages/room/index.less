@@ -1,0 +1,158 @@
+.chat-room {
+  height: 100vh;
+  background: #ededed;
+  display: flex;
+  flex-direction: column;
+
+  .message-list {
+    flex: 1;
+    padding: 20px 24px 40px;
+  }
+
+  .time-tip {
+    text-align: center;
+    margin: 16px 0 24px;
+
+    text {
+      font-size: 22px;
+      color: #999;
+      background: rgba(0, 0, 0, 0.1);
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+  }
+
+  .message-item {
+    display: flex;
+    margin-bottom: 24px;
+    align-items: flex-start;
+    animation: slideUp 0.25s ease-out;
+
+    &.self {
+      flex-direction: row-reverse;
+
+      .avatar {
+        margin-left: 12px;
+      }
+
+      .bubble-wrap {
+        flex-direction: row-reverse;
+      }
+
+      .bubble {
+        background: #95ec69;
+        border-radius: 8px 0 8px 8px;
+      }
+
+      .bubble-arrow {
+        margin-left: -1px;
+        border-width: 0 0 12px 12px;
+        border-color: transparent transparent transparent #95ec69;
+      }
+    }
+
+    &.other {
+      .avatar {
+        margin-right: 12px;
+      }
+
+      .bubble-wrap {
+        flex-direction: row-reverse;
+      }
+
+      .bubble {
+        background: #fff;
+        border-radius: 8px 0 8px 8px;
+      }
+
+      .bubble-arrow {
+        margin-left: -1px;
+        border-width: 0 0 12px 12px;
+        border-color: transparent transparent transparent #fff;
+      }
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
+    .bubble-wrap {
+      display: flex;
+      align-items: flex-start;
+      max-width: 75%;
+    }
+
+    .bubble-arrow {
+      width: 0;
+      height: 0;
+      border-style: solid;
+      flex-shrink: 0;
+      margin-top: 10px;
+    }
+
+    .bubble {
+      padding: 18px 22px;
+      min-height: 40px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+
+      .msg-text {
+        font-size: 30px;
+        line-height: 1.5;
+        color: #111;
+        word-break: break-all;
+      }
+    }
+  }
+
+  .input-bar {
+    min-height: 100px;
+    background: #f7f7f7;
+    border-top: 1px solid #d9d9d9;
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+    gap: 14px;
+
+    .input {
+      flex: 1;
+      min-height: 68px;
+      background: #fff;
+      border-radius: 6px;
+      padding: 16px 24px;
+      font-size: 30px;
+      border: 1px solid #ddd;
+    }
+
+    .send-btn {
+      width: 120px;
+      height: 68px;
+      background: #07c160;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.4;
+
+      &.active {
+        opacity: 1;
+      }
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

@@ -2,6 +2,7 @@ export default defineAppConfig({
   pages: [
     'pages/fujin/index',
     'pages/liaotian/index',
+    'pages/room/index',
     'pages/fabu/index',
     'pages/yule/index',
     'pages/wode/index'

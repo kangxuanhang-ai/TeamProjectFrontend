@@ -2,9 +2,9 @@
   "miniprogramRoot": "dist/",
   "projectname": "myApp",
   "description": "my",
-  "appid": "wx9d92164f45ea269d",
+  "appid": "wxc9b685e5065fcdae",
   "setting": {
-    "urlCheck": true,
+    "urlCheck": false,
     "es6": false,
     "enhance": false,
     "compileHotReLoad": false,
@@ -35,5 +35,6 @@
     "ignore": [],
     "include": []
   },
-  "editorSetting": {}
+  "editorSetting": {},
+  "libVersion": "3.15.2"
 }
