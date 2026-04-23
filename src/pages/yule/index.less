@@ -1,0 +1,129 @@
+.yule-page {
+  min-height: 100vh;
+  background: #f0f4ff;
+  padding: 0 0 40px;
+
+  .yule-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 60px 32px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .yule-title {
+      font-size: 48px;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    .yule-subtitle {
+      font-size: 26px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: 8px;
+    }
+  }
+
+  .yule-card {
+    margin: 24px 32px 0;
+    background: #fff;
+    border-radius: 20px;
+    padding: 32px 28px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    position: relative;
+    overflow: hidden;
+
+    &.ai-chat-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f0f4ff 100%);
+      border: 2px solid #e0e8ff;
+      cursor: pointer;
+
+      &:active {
+        transform: scale(0.98);
+        opacity: 0.9;
+      }
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: -30px;
+        right: -30px;
+        width: 120px;
+        height: 120px;
+        background: radial-gradient(circle, rgba(102, 126, 234, 0.15) 0%, transparent 70%);
+        border-radius: 50%;
+      }
+    }
+
+    &.coming-card {
+      opacity: 0.65;
+    }
+
+    .card-icon-wrap {
+      width: 88px;
+      height: 88px;
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+
+      &.ai-icon {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+      }
+
+      &.game-icon {
+        background: linear-gradient(135deg, #f093fb, #f5576c);
+      }
+
+      &.music-icon {
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+      }
+
+      .card-icon {
+        font-size: 44px;
+      }
+    }
+
+    .card-info {
+      flex: 1;
+      margin-left: 24px;
+
+      .card-name {
+        font-size: 32px;
+        font-weight: bold;
+        color: #1a1a2e;
+        display: block;
+      }
+
+      .card-desc {
+        font-size: 24px;
+        color: #888;
+        margin-top: 8px;
+        display: block;
+        line-height: 1.4;
+      }
+    }
+
+    .card-arrow {
+      .arrow-text {
+        font-size: 48px;
+        color: #667eea;
+        font-weight: bold;
+      }
+    }
+
+    .card-tag {
+      background: #f0f0f0;
+      border-radius: 20px;
+      padding: 6px 16px;
+
+      .tag-text {
+        font-size: 22px;
+        color: #999;
+      }
+    }
+  }
+}
