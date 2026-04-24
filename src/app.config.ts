@@ -5,6 +5,7 @@ export default defineAppConfig({
     'pages/room/index',
     'pages/fabu/index',
     'pages/yule/index',
+    'pages/yule/chat/index',
     'pages/wode/index'
   ],
   window: {
